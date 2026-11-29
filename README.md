@@ -160,11 +160,3 @@ See the full walkthrough in [`docs/RiskGuard_presentation.pdf`](docs/RiskGuard_p
 - [ ] Add unit tests and a CI workflow
 - [ ] Containerise with Docker Compose
 
-## 👥 Team
-
-<!-- Add names and GitHub / LinkedIn links -->
-- `<Name>` – `<role>`
-
-## 📄 License
-
-Released under the MIT License – see `LICENSE`.
