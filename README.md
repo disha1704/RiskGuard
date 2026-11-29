@@ -6,7 +6,7 @@
 <p align="center"><b>AI-powered financial fraud detection for credit card and UPI transactions</b></p>
 
 <p align="center">
-  🏆 <b>1st place</b> – &lt;Hackathon name, year&gt; &nbsp;·&nbsp;
+  🏆 <b>1st place</b> – &lt;HackFlash, 2025&gt; &nbsp;·&nbsp;
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
   <img alt="Flask" src="https://img.shields.io/badge/Flask-3.x-000000?logo=flask">
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-RandomForest-F7931E?logo=scikitlearn&logoColor=white">
