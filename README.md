@@ -141,16 +141,6 @@ python generate_data.py     # creates credit_card_fraud_dataset_250k.csv
 python train_model.py       # saves models/best_fraud_detection_model.pkl
 ```
 
-## 🖼️ Screenshots
-
-<!-- After adding your own screenshots to docs/images/, replace this comment with:
-| Landing page | Bulk result + LIME | Live bank dashboard |
-|---|---|---|
-| ![](docs/images/screenshot-home.png) | ![](docs/images/screenshot-bulk-lime.png) | ![](docs/images/screenshot-bank-dashboard.png) |
--->
-
-See the full walkthrough in [`docs/RiskGuard_presentation.pdf`](docs/RiskGuard_presentation.pdf).
-
 ## ⚠️ Limitations & roadmap
 
 - [ ] Train and evaluate on real or public benchmark datasets (e.g. an anonymised card-fraud dataset)
