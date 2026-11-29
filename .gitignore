@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated at runtime
+uploads/
+results/
+uploaded_file.csv
+output_with_explanations.csv
+predicted_*.csv
+services/credit_card/credit_card_fraud_dataset_250k.csv
