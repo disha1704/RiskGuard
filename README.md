@@ -2,11 +2,11 @@
   <img src="docs/images/banner.png" alt="RiskGuard – Financial Fraud Detection System" width="720">
 </p>
 
-<h1 align="center">🛡️ RiskGuard</h1>
+<h1 align="center"> RiskGuard</h1>
 <p align="center"><b>AI-powered financial fraud detection for credit card and UPI transactions</b></p>
 
 <p align="center">
-  🏆 <b>1st place</b> – &lt;HackFlash, 2025&gt; &nbsp;·&nbsp;
+  <b>1st place</b> – &lt;HackFlash, 2025&gt; &nbsp;·&nbsp;
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
   <img alt="Flask" src="https://img.shields.io/badge/Flask-3.x-000000?logo=flask">
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-RandomForest-F7931E?logo=scikitlearn&logoColor=white">
@@ -16,7 +16,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 
 Online fraud – stolen cards, fake UPI IDs, phishing – costs consumers and banks billions every year, and most detection tools are out of reach for ordinary users and small businesses.
 
@@ -24,21 +24,21 @@ Online fraud – stolen cards, fake UPI IDs, phishing – costs consumers and ba
 
 <p align="center"><img src="docs/images/solution.png" alt="RiskGuard solution overview" width="720"></p>
 
-## ✨ Features
+##  Features
 
 | | Feature | Details |
 |---|---|---|
-| 💳 | **Credit card fraud detection** | Bulk CSV upload and manual single-transaction check |
-| 📲 | **UPI fraud detection** | Bulk CSV upload; flags VPN usage, remote-access tools, QR-code abuse |
-| 🔍 | **Explainability** | LIME plots for credit card predictions; SHAP analysis notebook for UPI |
-| 🏦 | **Live bank screening (mock)** | API that approves or blocks transactions and a live-updating dashboard |
-| 💬 | **FAQ chatbot** | Answers common fraud-prevention questions |
-| 📊 | **Fraud trends dashboard** | Chart.js charts of fraud trends (sample data) |
-| ⬇️ | **Downloadable results** | Predictions exported as CSV with the fraud cause per row |
+|  | **Credit card fraud detection** | Bulk CSV upload and manual single-transaction check |
+|  | **UPI fraud detection** | Bulk CSV upload; flags VPN usage, remote-access tools, QR-code abuse |
+|  | **Explainability** | LIME plots for credit card predictions; SHAP analysis notebook for UPI |
+|  | **Live bank screening (mock)** | API that approves or blocks transactions and a live-updating dashboard |
+|  | **FAQ chatbot** | Answers common fraud-prevention questions |
+|  | **Fraud trends dashboard** | Chart.js charts of fraud trends (sample data) |
+|  | **Downloadable results** | Predictions exported as CSV with the fraud cause per row |
 
 <p align="center"><img src="docs/images/features.png" alt="RiskGuard feature overview" width="720"></p>
 
-## 🏗️ Architecture
+##  Architecture
 
 ```mermaid
 flowchart LR
@@ -58,7 +58,7 @@ flowchart LR
 
 <p align="center"><img src="docs/images/bank-live-flow.png" alt="Live bank fraud detection flow" width="720"></p>
 
-## 🧠 Data & models
+## Data & models
 
 | Service | Data | Model / logic |
 |---|---|---|
@@ -70,7 +70,7 @@ flowchart LR
 
 > ⚠️ **Note on results:** all datasets are synthetic and the credit-card labels come from a transparent risk-score rule, so reported metrics describe how well the model learns that rule, **not** real-world fraud performance. Treat this project as a working prototype / proof of concept.
 
-## 🧰 Tech stack
+## Tech stack
 
 <p align="center"><img src="docs/images/tech-stack.png" alt="Technologies used" width="720"></p>
 
@@ -107,7 +107,7 @@ RiskGuard/
 └── data/sample/                        # small sample CSV to try the upload
 ```
 
-## 🚀 Getting started
+## Getting started
 
 **Prerequisites:** Python 3.10+ and `pip`.
 
